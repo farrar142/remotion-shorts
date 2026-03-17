@@ -1,0 +1,13 @@
+# 생성된 프로젝트 소스 (각 프로젝트별 node_modules 등 포함)
+sources/
+
+# 렌더링 결과물
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Node
+node_modules/

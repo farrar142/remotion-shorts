@@ -1,0 +1,14 @@
+{
+    "servers": {
+        "remotion-documentation": {
+            "command": "npx",
+            "args": [
+                "@remotion/mcp@latest"
+            ]
+        },
+        "qwen3-tts": {
+            "type": "http",
+            "url": "http://localhost:9101/mcp/"
+        }
+    }
+}
